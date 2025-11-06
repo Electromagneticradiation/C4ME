@@ -1,0 +1,6 @@
+{
+    "language": "en",
+    "sample_rate": 16000,
+    "use_vosk": true,
+    "OCR_LANG" : "eng"
+}
